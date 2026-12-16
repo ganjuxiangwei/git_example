@@ -40,5 +40,10 @@ m0 u1_m0(
     .i_rst_n    ( i_rst_n   )
 );
 
+m0 u2_m0(
+    .i_clk      ( i_clk     ),
+    .i_rst_n    ( i_rst_n   )
+);
+
                                                                    
 endmodule                                                          
