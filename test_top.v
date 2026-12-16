@@ -30,7 +30,12 @@ module test_top(
 
 reg     [ 7:0]          r_cnt = 'd0;
 
-m0 u_m0(
+m0 u0_m0(
+    .i_clk      ( i_clk     ),
+    .i_rst_n    ( i_rst_n   )
+);
+
+m0 u1_m0(
     .i_clk      ( i_clk     ),
     .i_rst_n    ( i_rst_n   )
 );
