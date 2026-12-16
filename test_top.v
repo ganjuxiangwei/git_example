@@ -29,6 +29,11 @@ module test_top(
 );
 
 reg     [ 7:0]          r_cnt = 'd0;
-                                                                   
+
+m0 u_m0(
+    .i_clk      ( i_clk     ),
+    .i_rst_n    ( i_rst_n   )
+);
+
                                                                    
 endmodule                                                          
